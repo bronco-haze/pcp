@@ -1,4 +1,0 @@
-# Static site: nothing to build. Headers live in _headers (also read by Cloudflare Pages).
-[build]
-  publish = "."
-  command = ""
